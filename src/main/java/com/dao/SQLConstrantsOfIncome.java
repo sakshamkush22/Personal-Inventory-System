@@ -1,0 +1,23 @@
+package com.dao;
+
+public class SQLConstrantsOfIncome {
+	public final static String ADD_INCOMES="insert into INCOMES(INC_AC,USER_ID,INC_CATID,AMOUNT,TRANSECTION_DATE,RECIVE_BY,REMARK) values(?,?,?,?,?,?,?)";
+	public final static String UPDATE_INCOMES="update INCOMES set INC_ID=?,USER_ID=?,INC_CATID=?,AMOUNT=?,TRANSECTION_DATE=?,RECIVE_BY=?,REMARK=? where INC_ID=?";
+	public final static String DELETE_INCOMES="delete from INCOMES where INC_AC=?";
+	public final static String VIEW_INCOMES_BY_ID="select INC_ID,INC_AC,USER_ID,INC_CATID,AMOUNT,TRANSECTION_DATE,RECIVE_BY,REMARK from INCOMES where  INC_ID=?";
+	public final static String VIEW_INCOMES_BY_USER_ID="select INC_ID, INC_AC,USER_ID,INC_CATID,AMOUNT,TRANSECTION_DATE,RECIVE_BY,REMARK from INCOMES where  USER_ID=?";
+	public final static String VIEW_INCOMES_BY_USER_ID_FROM_DATE="select INC_ID,INC_AC,USER_ID,INC_CATID,AMOUNT,TRANSECTION_DATE,RECIVE_BY,REMARK from INCOMES where  USER_ID=? and TRANSECTION_DATE>=?";
+	public final static String VIEW_INCOMES_BY_USER_ID_TO_DATE="select INC_ID,INC_AC,USER_ID,INC_CATID,AMOUNT,TRANSECTION_DATE,RECIVE_BY,REMARK from INCOMES where  USER_ID=? and TRANSECTION_DATE<=?";
+	public final static String VIEW_INCOMES_BY_USER_ID_BETEWEEN_DATE="select INC_ID,INC_AC,USER_ID,INC_CATID,AMOUNT,TRANSECTION_DATE,RECIVE_BY,REMARK from INCOMES where  USER_ID=? and TRANSECTION_DATE between(?,?)";
+
+	
+	
+	
+	
+	
+	
+	
+	 	
+	
+
+}
